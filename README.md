@@ -13,19 +13,25 @@ Hyogun Lee
   - Praise the `λ` and combinators `\[T]/`
   - (Functional) compiler & VM
   - Static analyzer
-- Prefer purely functional languages anyway (ML, Haskell, OCaml)
-- [Graphical programming](https://github.com/lumiknit/kitl) / Literate Programming
-- C, Rust (for building interpreter :) )
-- Super-lightweight (small and fast..!) something (e.g. lua, busybox, etc.)
+- Rust, as some ML dialect but fast and with practical tools. (I preferred Haskell, OCaml before.)
+- Go, for scratching.
+- Super-lightweight (small and fast..!) something (e.g. lua, busybox, etc.), which can combine with others.
+  - [j2](https://github.com/lumiknit/J2): My directory jump util.
+  - [edc](https://github.com/lumiknit/lumiknit-cli-edc) for cli tasks.
+  - [1q](https://github.com/lumiknit/oneq), extended and faster one as jq.
   - Minimal(?) TUI app? [j2](https://github.com/lumiknit/j2)
-- RISC-V
-- ~~Emacs~~
+- My Editor: [lu](https://github.com/lumiknit/lumiknit-micro-editor)
+  - Simple alternative of helix, but smaller and non-modal.
   - My little finger tired.... currently using custom keymap [alty](https://github.com/lumiknit/alty-key-map)
+  - History: VS -> VIM -> Emacs -> ATOM -> VS Code -> Emacs -> NVIM -> Zed -> **lu** (my own editor)
+- Simple web utils for my phone. (Why iphone requires payment to install custom app?)
+  - [huji](https://github.com/lumiknit/huji): Simple novel writer.
+  - https://lumiknit.github.io/apps/ Other apps
+- RISC-V
 - Pretty fonts
-  - With ligatures..! (❤️ [pragmatapro](https://github.com/lumiknit/emacs-pragmatapro-ligatures), [iosevka](https://github.com/lumiknit/iosevka-lumi))
-  - With simple but awesome theme such as [newsprint](https://github.com/lumiknit/vscode-newsprint-theme)
+  - My current fonts: [Sarasa Gothic Lumi K](https://github.com/lumiknit/iosevka-lumi)
+  - And ones I used before: ([pragmatapro](https://github.com/lumiknit/emacs-pragmatapro-ligatures), [iosevka](https://github.com/lumiknit/iosevka-lumi))
 - And misc.
-  - GoLang, python and web for ML platform
   - Docker & K8S Cluster & Helm
 
 ## Bio
